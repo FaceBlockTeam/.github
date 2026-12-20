@@ -1,596 +1,117 @@
-<div align="center">
+# FaceBlock PoAI
 
-# PoAI
+**Decentralized GPU Computing · AI Inference Mining · Proof of Useful Work**
 
-## Proof of Artificial Intelligence
+[![License](https://img.shields.io/badge/license-ISC-blue.svg)](LICENSE)
 
-### The Decentralized Protocol for Intelligence Assets and AI Brain Evolution
+**Contribute GPU · Mine FBC · Rent Compute · Power AI**
 
+FaceBlock PoAI is a decentralized AI computing network that transforms distributed GPU resources into a collaborative infrastructure for AI inference and computation.
 
-**One Human • One AI Brain • One Intelligence Asset**
+Anyone can contribute GPU computing power, participate in AI workloads, and earn FBC rewards. Developers and businesses can access distributed GPU resources to run AI models and inference workloads, paying for computing services with FBC.
 
----
+PoAI combines GPU mining, distributed task scheduling, AI inference, verifiable computation, and decentralized settlement into one open network.
 
-Building the infrastructure for the Intelligence Age.
+## Core Architecture
 
-[📄 Whitepaper](./paper) • [📚 Documentation](./docs) • [📐 Specifications](./specs)
+| Component | Description |
+|---|---|
+| **GPU Miner** | Connects GPU resources to the network, executes AI workloads, and earns FBC rewards. |
+| **GPU Registry** | Registers GPU nodes and tracks hardware capabilities, availability, and performance. |
+| **Task Scheduler** | Matches AI workloads with suitable GPU workers and distributes computing tasks. |
+| **AI Worker** | Runs AI models, LLM inference, and GPU-accelerated computing workloads. |
+| **Proof Verifier** | Validates computation records, task execution, and inference results. |
+| **FBC Settlement** | Handles mining rewards, compute payments, and network incentives. |
+| **PoAI Node** | Coordinates network operations, node communication, and task lifecycle management. |
 
-</div>
+## How It Works
 
+1. **Connect GPU** — Register computing resources with the PoAI network.
+2. **Receive Tasks** — GPU workers receive AI workloads through distributed scheduling.
+3. **Execute AI** — Perform inference and GPU computing tasks.
+4. **Verify Work** — Submit execution evidence and validate completed workloads.
+5. **Earn FBC** — Receive rewards for verified computing contributions.
+6. **Rent Compute** — Use FBC to access distributed GPU resources.
 
----
+## Proof of Useful Work
 
-# Overview
+PoAI is designed around three complementary verification layers:
 
-Artificial Intelligence is becoming the fundamental infrastructure of the next digital era.
+- **Proof of Compute (PoC):** Evidence that assigned computational workloads were executed.
+- **Proof of Inference (PoI):** Verification that AI inference tasks were completed according to their requirements.
+- **Proof of Intelligence:** Evaluation of AI output quality and task usefulness.
 
-However, today's AI ecosystem has a critical limitation:
+These layers distinguish resource contribution, task completion, and output quality. They are separate verification challenges and will be developed incrementally.
 
-- Intelligence is controlled by centralized platforms.
-- AI models are isolated and difficult to evolve.
-- Human knowledge, experience, and AI capabilities cannot become portable assets.
+## Repository Layout
 
-PoAI introduces a new primitive:
+| Directory | Description |
+|---|---|
+| `node/` | Core PoAI node and network coordination. |
+| `miner/` | GPU mining client and computing resource integration. |
+| `registry/` | GPU registration, discovery, and resource management. |
+| `scheduler/` | Distributed AI workload scheduling and allocation. |
+| `worker/` | AI inference runtime and GPU computing execution. |
+| `verifier/` | Computation and inference verification. |
+| `ledger/` | FBC rewards, payments, and settlement. |
+| `protocol/` | Network protocols, APIs, and developer SDKs. |
+| `wallet/` | FBC wallet and transaction interfaces. |
+| `apps/` | User-facing applications and network dashboards. |
+| `tools/` | Development, testing, and deployment utilities. |
 
-> **Intelligence as an Asset.**
+## GPU Computing Infrastructure
 
-PoAI (**Proof of Artificial Intelligence**) is an open protocol for creating, owning, verifying, exchanging, and evolving intelligence.
+PoAI aims to support heterogeneous GPU computing environments:
 
-It combines:
+- NVIDIA CUDA
+- AMD ROCm
+- llama.cpp-based inference
+- vLLM-compatible inference runtimes
+- Distributed AI inference
+- Multi-GPU workload scheduling
 
-- **Bittensor-style decentralized intelligence networks**
-- **Stellar-inspired federated consensus**
-- **AI Brain architecture**
-- **Proof of Intelligence mechanisms**
+Runtime compatibility and hardware support are developed and validated independently.
 
-to build an open intelligence infrastructure for the AI era.
+## FBC Economy
 
+FBC is the utility and settlement token of the PoAI network.
 
----
+Its intended functions include:
 
-# Vision
+- Rewards for verified GPU computing contributions.
+- Payments for AI inference and GPU rental services.
+- Settlement between computing providers and consumers.
+- Network participation and service incentives.
 
-The Internet connected computers.
+## Development Roadmap
 
-Blockchain connected value.
+**Phase 1 — GPU Mining**
 
-AI connects intelligence.
+GPU registration, resource discovery, AI workers, and basic compute rewards.
 
-PoAI builds the missing protocol layer for the Intelligence Age.
+**Phase 2 — Distributed AI Computing**
 
-Our vision:
+Task scheduling, inference verification, heterogeneous GPU support, and compute marketplace.
 
-```
-Every Human
+**Phase 3 — Decentralized Intelligence Network**
 
-      +
+Advanced proof mechanisms, distributed inference optimization, and a scalable AI computing economy.
 
-Every AI Brain
+## Development Principles
 
-      +
+- Open and permissionless GPU participation.
+- Verifiable computing contributions.
+- Efficient distributed AI inference.
+- Hardware-independent architecture.
+- Transparent FBC settlement.
+- Modular and extensible infrastructure.
 
-Every Intelligence Asset
+## Mission
 
-      +
+Make GPU computing accessible, useful, and economically collaborative.
 
-Every AI Agent
-
-
-          ↓
-
-
-Global Intelligence Network
-```
-
----
-
-# Core Concepts
-
-
-## 🧠 AI Brain
-
-An AI Brain is a lifelong evolving intelligence companion.
-
-Unlike traditional chatbots, an AI Brain maintains:
-
-- Personal memory
-- Knowledge
-- Skills
-- Reasoning patterns
-- Experience
-- Intelligence Assets
-
-
-Architecture:
-
-```
-AI Brain
-
- ├── Memory Layer
-
- ├── Knowledge Layer
-
- ├── Skill Layer
-
- ├── Reasoning Engine
-
- ├── Intelligence Assets
-
- └── Evolution History
-
-```
-
-Each human can own and evolve their own AI Brain.
-
+**Mine Compute. Power Intelligence.**
 
 ---
 
-# 💎 Intelligence Asset
-
-PoAI introduces **Intelligence Asset** as a new digital primitive.
-
-An Intelligence Asset represents reusable intelligence:
-
-Examples:
-
-- Expert knowledge
-- Programming capability
-- Trading strategies
-- Scientific reasoning
-- Agent workflows
-- Decision models
-- Personal experience
-
-
-Traditional software:
-
-```
-Software executes instructions.
-```
-
-PoAI:
-
-```
-Intelligence solves problems.
-```
-
-Intelligence Assets are:
-
-- Ownable
-- Transferable
-- Composable
-- Verifiable
-- Evolvable
-
-
----
-
-# 🌎 World Intelligence Model
-
-PoAI aims to create a decentralized intelligence layer.
-
-Similar to:
-
-```
-Bitcoin
-
-=
-Decentralized Value Network
-
-
-Internet
-
-=
-Global Information Network
-
-
-PoAI
-
-=
-Global Intelligence Network
-
-```
-
-The World Intelligence Model emerges from:
-
-```
-Human Intelligence
-
-        +
-
-AI Agents
-
-        +
-
-Intelligence Assets
-
-        +
-
-Collective Learning
-
-
-        ↓
-
-
-World Intelligence
-```
-
----
-
-# Protocol Architecture
-
-
-```
-                 World Intelligence Layer
-
-
-                         ▲
-
-
-              Intelligence Marketplace
-
-
-                         ▲
-
-
-              Proof of Intelligence Layer
-
-
-                         ▲
-
-
-          Intelligence Subnet Network
-
-
-                         ▲
-
-
-              AI Brain Runtime
-
-
-                         ▲
-
-
-              AI Models / Agents
-
-
-                         ▲
-
-
-                    Compute Layer
-
-```
-
----
-
-# Proof of Intelligence
-
-PoAI introduces a new consensus primitive:
-
-```
-Proof of Intelligence (PoI)
-```
-
-Traditional blockchain:
-
-```
-Proof of Work
-
-Resource:
-Computation
-```
-
-PoAI:
-
-```
-Proof of Intelligence
-
-Resource:
-Useful Intelligence Contribution
-```
-
-Intelligence contribution is evaluated through:
-
-```
-Intelligence Score
-
-=
-
-Capability
-
-×
-
-Novelty
-
-×
-
-Utility
-
-×
-
-Consensus Reputation
-
-```
-
-The network rewards participants who create valuable intelligence.
-
-
----
-
-# Intelligence Subnet Network
-
-Inspired by decentralized AI networks.
-
-PoAI allows different intelligence domains to form specialized subnets.
-
-Example:
-
-```
-                 PoAI Network
-
-
-                      |
-
-        +-------------+-------------+
-
-        |                           |
-
- Coding Intelligence        Science Intelligence
-
-
-        |                           |
-
-     Miners                    Miners
-
-
-        |                           |
-
-   Validators              Validators
-
-
-        |                           |
-
-        +-------- Consensus --------+
-
-```
-
-Possible subnets:
-
-- Coding Intelligence
-- Financial Intelligence
-- Scientific Intelligence
-- Robotics Intelligence
-- Autonomous Agents
-- Research Intelligence
-
-
----
-
-# Consensus Layer
-
-PoAI uses a Stellar-inspired federated consensus architecture.
-
-
-Key properties:
-
-- Federated Byzantine Agreement
-- Quorum-based validation
-- Fast finality
-- Energy efficient consensus
-- Decentralized governance
-
-
-Consensus validates:
-
-- Intelligence contributions
-- Asset evolution
-- Reputation updates
-- Network rewards
-
-
----
-
-# Recursive Intelligence Evolution
-
-PoAI enables intelligence inheritance and continuous evolution.
-
-```
-AI Brain v1
-
-      |
-
-Learning
-
-      |
-
-New Intelligence Asset
-
-      |
-
-Asset Composition
-
-      |
-
-AI Brain v2
-
-      |
-
-Collective Intelligence Evolution
-
-```
-
-The objective:
-
-Build an intelligence network that improves over time.
-
-
----
-
-# Technology Relationship
-
-
-## Large Language Models
-
-Provide:
-
-```
-Knowledge Generation
-```
-
-
-## AI Agents
-
-Provide:
-
-```
-Autonomous Execution
-```
-
-
-## Bittensor-style Networks
-
-Provide:
-
-```
-Open Intelligence Markets
-```
-
-
-## Stellar SCP
-
-Provides:
-
-```
-Federated Consensus
-```
-
-
-## PoAI
-
-Provides:
-
-```
-Intelligence Ownership
-
-+
-
-Intelligence Evolution
-
-+
-
-Intelligence Economy
-```
-
-
----
-
-# Repository Structure
-
-
-```
-PoAI/
-
-├── paper/
-│   Research papers and whitepapers
-│
-├── specs/
-│   Protocol specifications
-│
-├── docs/
-│   Developer documentation
-│
-├── core/
-│   Protocol implementation
-│
-├── subnet/
-│   Intelligence subnet framework
-│
-├── sdk/
-│   Developer SDK
-│
-├── examples/
-│   Reference examples
-│
-└── research/
-    Experimental research
-
-```
-
----
-
-# Roadmap
-
-
-## Phase 1 — Protocol Foundation
-
-- Intelligence Asset Standard
-- AI Brain Specification
-- Proof of Intelligence Design
-- Consensus Architecture
-
-
-## Phase 2 — Intelligence Network
-
-- Subnet Framework
-- Miner / Validator Network
-- Intelligence Marketplace
-
-
-## Phase 3 — Recursive Intelligence
-
-- AI Brain Evolution
-- Intelligence Inheritance
-- World Intelligence Model
-
-
----
-
-# Research Areas
-
-- Intelligence Asset Protocol
-- AI Brain Architecture
-- Proof of Intelligence Consensus
-- Recursive Intelligence Evolution
-- Multi-Agent Intelligence
-- Intelligence Economics
-- Human-AI Collaboration
-
-
----
-
-# Contributing
-
-PoAI is an open research and development project.
-
-We welcome contributions in:
-
-- Artificial Intelligence
-- Blockchain Protocols
-- Consensus Algorithms
-- Agent Systems
-- Machine Learning
-- Distributed Systems
-
-
-Please read:
-
-```
-CONTRIBUTING.md
-```
-
----
-
-# License
-
-Apache-2.0
-
-
----
-
-<div align="center">
-
-# PoAI
-
-## From Computation to Intelligence.
-
-</div>
+*FaceBlock PoAI is an evolving open-source project. Repository components, verification mechanisms, hardware compatibility, and network economics are subject to implementation and testing.*
